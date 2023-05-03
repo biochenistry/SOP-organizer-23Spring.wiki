@@ -13,6 +13,13 @@ From the **Topology** page in Openshift, click on the sop-git-frontend applicati
 
 ### Troubleshooting
 
+**Failed to pull Docker container**
+
 > error: build error: failed to pull image: After retrying 2 times, Pull image still failed due to error: Error determining manifest MIME type for
 
 ISU has a shared rate limit across all LAS applications for how many times Docker images can be accessed. If you get this error, you will have to wait a while (20 mins to a couple of hours) and try again.
+
+
+**Failed to clone repository**
+
+If this repository changes to Private, you will need to update the URL in Openshift to use the ssh cloning method instead of the HTTPS method. You will also need to add an authentication key. Since the repository is currently public, no authentication key is currently stored in Openshift. 
