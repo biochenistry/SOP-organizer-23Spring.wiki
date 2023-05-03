@@ -4,9 +4,15 @@ The frontend and backend aspects of the application can each be deployed indepen
 
 ## Deploying the backend
 
-TODO
+From the **Topology** page in Openshift, click on the sop-git-backend application. Under the **Resources** tab, click on **Start Build** to deploy the backend service from the **main branch** in GitHub.
 
 
 ## Deploying the frontend
 
-TODO
+From the **Topology** page in Openshift, click on the sop-git-frontend application. Under the **Resources** tab, click on **Start Build** to deploy the frontend service from the **main branch** in GitHub.
+
+### Troubleshooting
+
+> error: build error: failed to pull image: After retrying 2 times, Pull image still failed due to error: Error determining manifest MIME type for
+
+ISU has a shared rate limit across all LAS applications for how many times Docker images can be accessed. If you get this error, you will have to wait a while (20 mins to a couple of hours) and try again.
